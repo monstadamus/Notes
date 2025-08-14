@@ -1,0 +1,19 @@
+# Логи и кэши
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Директории
+node_modules/
+dist/
+.temp/
+.cache/
+
+# Файлы окружения
+.env
+.env.local
+
+# Настройки IDE
+.idea/
+.vscode/
+.DS_Store

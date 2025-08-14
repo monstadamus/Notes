@@ -1,0 +1,18 @@
+## .NET ##
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.njsproj
+*.sw?
+packages/
+
+## IDE ##
+.idea/
+.vscode/
+
+## Базы данных ##
+*.db
+__EFMigrationsHistory/
+appsettings.Development.json
